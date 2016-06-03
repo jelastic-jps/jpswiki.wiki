@@ -1,5 +1,3 @@
-# Jelastic Add-ons
-
 Jelastic add-on represents a package with a kind of a patch, that can be applied to an environment in order to improve and complement its functionality. The full list of the available at a platform add-ons can be seen at the corresponding same-named section of [Jelastic Marketplace](https://docs.jelastic.com/marketplace#add-ons).
 
 ### How to install an add-on?
