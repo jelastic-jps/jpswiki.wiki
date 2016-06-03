@@ -7,6 +7,7 @@ The full list of the available at a platform one-click packages can be seen at t
 
 In case you can’t find the desired solution within the list of available ones at your Jelastic dashboard, you can either:
 - use the one-click installation widget at the appropriate [GitHub repository](https://github.com/JelasticJPS?tab=repositories) description 
+- copy the *raw* link to package manifest file and insert it within the **URL** tab of the [import](https://docs.jelastic.com/environment-export-import#import) dashboard section
 - save content of package manifest as a *.json* file and [import](https://docs.jelastic.com/environment-export-import#import) it to the dashboard. Herewith, you can apply any necessary adjustments to template settings through this file (if such are required) and install its customized version in the similar way.
 
 ###### For Cluster Admins
