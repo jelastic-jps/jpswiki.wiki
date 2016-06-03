@@ -5,6 +5,7 @@ Jelastic add-on represents a package with a kind of a patch, that can be applied
 
 In case you can’t find the desired package within the list of available ones at your Jelastic dashboard, you can either:
 - use the one-click installation widget at the appropriate [GitHub repository](https://github.com/JelasticJPS?tab=repositories) description 
+- copy the *raw* link to add-on’s manifest file and insert it within the **URL** tab of the [import](https://docs.jelastic.com/environment-export-import#import) dashboard section
 - save the content of add-on’s manifest as a *.json* file and [import](https://docs.jelastic.com/environment-export-import#import) it to the dashboard. Herewith, you can apply any necessary adjustments to an add-on through this file (if such are required) and install its customized version in the similar way.
 
 ###### For Cluster Admins
